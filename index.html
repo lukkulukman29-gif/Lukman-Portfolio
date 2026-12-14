@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lukmanul Hakkeem</title>
+<meta name="claude:search" content="A one-page personal portfolio website for an ERPNext functional consultant. Visitors see his name and a row of key figures, then a filterable list of client implementations, a five-step implementation process, the modules covered and a background record, and get in touch by email. White page with deep blue bands and royal blue accents and a classic serif for headings. Also called a resume site or consultant portfolio.">
+<meta name="description" content="Lukmanul Hakkeem is a Frappe certified ERPNext functional consultant in Kochi, India: requirement analysis, module configuration, data migration from Tally and Excel, and user training.">
+<meta property="og:title" content="Lukmanul Hakkeem, ERPNext functional consultant">
+<meta property="og:description" content="ERPNext implementations across manufacturing, HRMS, POS, asset, CRM, sales and purchase. Based in Kochi, India.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231d4ed8'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3ELH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1020);--ink:light-dark(#111827,#e6eaf5);--mute:light-dark(#4b5563,#a3acc2);--rule:light-dark(#e2e6ee,#232b40);--accent:light-dark(#1d4ed8,#8fb0ff);--field:light-dark(#1e3a8a,#172a63);--field2:light-dark(#2449a8,#1d3478);--btn:light-dark(#1d4ed8,#8fb0ff);--btnink:light-dark(#fff,#0b1020);--serif:"Libre Caslon Text",Georgia,"Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4vw,44px)}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(48px,7vw,96px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1 Inter,system-ui,sans-serif;text-decoration:none;color:var(--ink);background:none;cursor:pointer}
+.btn.pri{background:var(--btn);border-color:var(--btn);color:var(--btnink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.field{--ink:#fff;--mute:#cdd8f6;--rule:rgba(255,255,255,.28);--accent:#bcd0ff;--btn:#fff;--btnink:#1e3a8a;color:var(--ink);background:linear-gradient(165deg,var(--field2),var(--field))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
+header nav{display:flex;gap:2px;overflow-x:auto;margin-left:-12px}
+header nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 12px;font-size:15px;color:var(--mute);text-decoration:none;white-space:nowrap}
+header nav a:hover{color:var(--ink)}
+header .btn{min-height:40px;padding:0 14px;font-size:14px;flex:none;margin-left:auto}
+@media(max-width:640px){header .btn{display:none}header nav a{padding:0 9px}}
+</style>
+<header class="pad">
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#modules">Modules</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="Lukmanul-Hakkeem-Resume.pdf" target="_blank" rel="noopener">Download CV</a>
+  </div>
+</header>
+
+<style>
+.hero{padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(24px,3vw,40px)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;padding-bottom:clamp(28px,4vw,44px);border-bottom:3px solid var(--ink)}
+.intro h1{font-size:clamp(40px,5.6vw,52px)}
+.intro .role{font:400 clamp(20px,2.2vw,24px)/1.3 var(--serif);color:var(--accent);margin-top:12px}
+.lede{font-size:17px;max-width:60ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.figs{margin:clamp(28px,3.5vw,44px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.figs div{padding:4px 24px;border-left:1px solid var(--rule)}
+.figs div:first-child{border-left:0;padding-left:0}
+.figs dt{font:400 clamp(40px,4.4vw,52px)/1 var(--serif);color:var(--accent)}
+.figs dt.word{font-size:clamp(30px,3.2vw,36px);line-height:clamp(40px,4.4vw,52px);padding-top:4px}
+.figs dd{margin:10px 0 0;font-size:15px;color:var(--mute);max-width:30ch}
+@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}.figs div,.figs div:first-child{padding:18px 0;border-left:0;border-top:1px solid var(--rule)}.figs div:nth-child(-n+2){border-top:0}}
+@media(max-width:420px){.figs{grid-template-columns:minmax(0,1fr)}.figs div:nth-child(2){border-top:1px solid var(--rule)}}
+</style>
+<section class="band pad hero" id="top">
+  <div class="wrap">
+    <div class="intro">
+      <div>
+        <h1>Lukmanul Hakkeem</h1>
+        <p class="role">ERPNext functional consultant, Kochi</p>
+      </div>
+      <div>
+        <p class="lede">I take the way a business already works and turn it into an ERPNext setup its people can run: requirement analysis, module configuration, workflow customization, data migration and user training.</p>
+        <div class="ctas">
+          <a class="btn pri" href="mailto:lukkulukman29@gmail.com">Email me</a>
+          <a class="btn" href="Lukmanul-Hakkeem-Resume.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+      </div>
+    </div>
+
+    <dl class="figs">
+        <div><dt>4+</dt><dd>years implementing ERPNext for clients, since April 2022</dd></div>
+        <div><dt>14</dt><dd>client implementations across manufacturing, food, healthcare, rentals, distribution and retail</dd></div>
+        <div><dt>50+</dt><dd>user training sessions on inventory, accounting and POS</dd></div>
+        <div><dt class="word">Certified</dt><dd>ERPNext Functional Consultant, Frappe, August 2026</dd></div>
+      </dl>
+  </div>
+</section>
+
+<style>
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 48px;align-items:end;margin-bottom:28px}
+.shead p{color:var(--mute);max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.chips button{min-height:44px;padding:0 16px;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--ink);font:500 15px/1 Inter,system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chips button span{color:var(--mute);font-weight:400}
+.chips button:hover{border-color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:var(--btnink)}
+.chips button[aria-pressed=true] span{color:inherit;opacity:.8}
+.shown{font-size:14px;color:var(--mute);margin:12px 0 0}
+.proj{list-style:none;margin:12px 0 0;padding:0;border-top:3px solid var(--ink)}
+.proj li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.5fr) minmax(0,1.1fr);gap:8px 32px;padding:20px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.proj li[hidden]{display:none}
+.proj h3{font-size:clamp(20px,2vw,23px);line-height:1.2}
+.proj p{color:var(--mute);max-width:52ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.tags span{font-size:13px;line-height:1;padding:6px 10px;border-radius:12px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);font-weight:500}
+@media(max-width:860px){.shead{grid-template-columns:minmax(0,1fr)}.proj li{grid-template-columns:minmax(0,1fr)}.tags{justify-content:flex-start}}
+</style>
+<section class="band pad" id="projects">
+  <div class="wrap">
+    <div class="shead">
+      <h2>Client implementations</h2>
+      <p>Most recent first. Pick a module to see where I have implemented it.</p>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter projects by module"></div>
+    <p class="shown" id="shown" aria-live="polite"></p>
+    <ul class="proj" id="proj">
+      <li data-m="Manufacturing|HRMS"><h3>Vajra Rubbers</h3><p>Manufacturing with BOM configuration, work orders and production planning. HR covering employee management, attendance and payroll.</p><div class="tags"></div></li>
+      <li data-m="Manufacturing|Inventory"><h3>Crust N Crumb</h3><p>Manufacturing operations, including production planning and inventory management.</p><div class="tags"></div></li>
+      <li data-m="Manufacturing"><h3>Navanimeditex</h3><p>Manufacturing module implementation.</p><div class="tags"></div></li>
+      <li data-m="CRM|Sales|Purchase|Support|HRMS"><h3>Pilotsmith</h3><p>CRM, sales, buying, support and HRMS.</p><div class="tags"></div></li>
+      <li data-m="Manufacturing|Sales|Purchase"><h3>Veettamma Food Products</h3><p>Manufacturing, sales and purchase.</p><div class="tags"></div></li>
+      <li data-m="Asset"><h3>Sreedhareeyam Ayurvedic Eyecare Hospital</h3><p>Asset management.</p><div class="tags"></div></li>
+      <li data-m="POS|HRMS"><h3>Travlounge</h3><p>Point of sale with KOT, plus HRMS.</p><div class="tags"></div></li>
+      <li data-m="Asset"><h3>Tooranco Car Rental</h3><p>Asset rental management.</p><div class="tags"></div></li>
+      <li data-m="CRM"><h3>Cars in India</h3><p>CRM module.</p><div class="tags"></div></li>
+      <li data-m="POS"><h3>Global Tyres</h3><p>Point of sale.</p><div class="tags"></div></li>
+      <li data-m="Asset"><h3>Rent Camera</h3><p>Asset management.</p><div class="tags"></div></li>
+      <li data-m="Sales|Purchase"><h3>Njayallur Distributors</h3><p>Route sales and purchase.</p><div class="tags"></div></li>
+      <li data-m="Sales"><h3>Livelaw</h3><p>Law book sales.</p><div class="tags"></div></li>
+      <li data-m="Sales|Purchase"><h3>Sharon Pipes</h3><p>Buying and selling workflows.</p><div class="tags"></div></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+#process h2{max-width:20ch}
+.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px 24px;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--ink);padding-top:16px}
+.steps li::before{content:counter(s);display:block;font:400 44px/1 var(--serif);margin-bottom:14px;color:var(--accent)}
+.steps h3{font-size:22px;line-height:1.2;margin-bottom:8px}
+.steps p{color:var(--mute);font-size:15px}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pad field" id="process">
+  <div class="wrap">
+    <h2>Five steps from the first meeting to go-live</h2>
+    <ol class="steps">
+      <li><h3>Understand the business</h3><p>Requirement analysis with the client team, mapping how sales, stock, production, people and money move today.</p></li>
+      <li><h3>Configure</h3><p>Set up the modules and customize workflows so ERPNext follows those processes, not the other way round.</p></li>
+      <li><h3>Migrate</h3><p>Bring existing data across from Tally, Excel and other legacy systems.</p></li>
+      <li><h3>Test</h3><p>Run each flow end to end and fix gaps before anyone depends on it.</p></li>
+      <li><h3>Train and support</h3><p>Hands-on sessions for each team, then support after go-live while the new way of working settles in.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin:0;border-top:3px solid var(--ink)}
+.mods div{padding:18px 0;border-bottom:1px solid var(--rule)}
+.mods dt{font:400 22px/1.2 var(--serif)}
+.mods dd{margin:6px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.mods{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pad" id="modules">
+  <div class="wrap">
+    <div class="shead">
+      <h2>Modules I set up and customize</h2>
+      <p>Configured for live client sites, from the shop floor to the payroll run.</p>
+    </div>
+    <dl class="mods">
+      <div><dt>Accounting</dt><dd>Accounts setup, reporting and migration from Tally</dd></div>
+      <div><dt>Inventory</dt><dd>Stock and inventory management</dd></div>
+      <div><dt>Manufacturing</dt><dd>BOMs, work orders and production planning</dd></div>
+      <div><dt>Sales</dt><dd>Sales workflows, including route sales</dd></div>
+      <div><dt>Purchase</dt><dd>Buying workflows</dd></div>
+      <div><dt>HRMS and payroll</dt><dd>Leave, attendance and payroll automation</dd></div>
+      <div><dt>Point of sale</dt><dd>POS integrations and kitchen order tickets</dd></div>
+      <div><dt>Asset</dt><dd>Asset management, depreciation and rentals</dd></div>
+      <div><dt>CRM</dt><dd>Leads, opportunities and customers</dd></div>
+      <div><dt>Support</dt><dd>Customer issues and service follow-up</dd></div>
+      <div><dt>Insights</dt><dd>Custom dashboards for real-time analytics</dd></div>
+    </dl>
+  </div>
+</section>
+
+<style>
+.bg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 48px}
+.bg .note{font:400 clamp(20px,2vw,23px)/1.45 var(--serif);max-width:30ch}
+.rec{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.rec li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 24px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.rec time{color:var(--accent);font-weight:500;font-size:15px;padding-top:3px}
+.rec h3{font-size:21px;line-height:1.25}
+.rec .org{color:var(--ink);font-size:15px;margin-top:2px}
+.rec p:last-child:not(.org){color:var(--mute);font-size:15px;margin-top:6px;max-width:60ch}
+@media(max-width:860px){.bg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.rec li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pad" id="background">
+  <div class="wrap bg">
+    <div>
+      <h2>Accounts first, then ERPNext</h2>
+      <p class="note" style="margin-top:20px">A commerce degree and a year of hands-on training at accounting firms came before ERPNext, so I set up systems with the books in mind.</p>
+    </div>
+    <ol class="rec">
+      <li><time>Apr 2022 - Present</time><div><h3>ERPNext Functional Consultant</h3><p class="org">Faircode Technologies</p><p>Client implementations from requirement analysis through configuration, migration, training and go-live support.</p></div></li>
+      <li><time>Oct 2021 - Mar 2022</time><div><h3>ERPNext Functional Consultant Training</h3><p class="org">Faircode Technologies</p><p>Six months of intensive training in system configuration, module setup, workflow customization, data migration and user training methods.</p></div></li>
+      <li><time>Jan 2021 - Dec 2021</time><div><h3>Accounts training</h3><p class="org">Accounting firms, Ernakulam</p><p>Accounting processes, financial reporting and analysis, automated accounting workflows and cost analysis.</p></div></li>
+      <li><time>2019</time><div><h3>B.Com</h3><p class="org">Calicut University</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;align-items:end}
+#contact p{color:var(--mute);max-width:46ch;margin-top:16px}
+.mail{display:block;font:400 clamp(24px,3.4vw,40px)/1.2 var(--serif);color:var(--ink);text-decoration:none;overflow-wrap:anywhere;border-bottom:2px solid var(--rule);padding-bottom:10px}
+.mail:hover{border-color:var(--ink)}
+#contact .ctas{margin-top:20px;align-items:center}
+#copied{font-size:14px;color:var(--mute);min-height:1em}
+@media(max-width:860px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pad field" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p>Email is the quickest way to reach me. Based in Kochi, India, and working in English and Malayalam.</p>
+    </div>
+    <div>
+      <a class="mail" href="mailto:lukkulukman29@gmail.com">lukkulukman29@gmail.com</a>
+      <div class="ctas">
+        <a class="btn pri" href="mailto:lukkulukman29@gmail.com">Email me</a>
+        <button class="btn" type="button" id="copy">Copy email</button>
+        <a class="btn" href="Lukmanul-Hakkeem-Resume.pdf" target="_blank" rel="noopener">Download CV</a>
+        <span id="copied" aria-live="polite"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:24px;font-size:14px;color:var(--mute)}
+footer a{color:var(--mute)}
+</style>
+<footer class="pad">
+  <div class="wrap">
+    <span>Lukmanul Hakkeem, ERPNext functional consultant</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+{
+  const list = document.getElementById('proj');
+  const rows = [...list.querySelectorAll('li')];
+  const chips = document.getElementById('chips');
+  const shown = document.getElementById('shown');
+  const order = ['Manufacturing','Sales','Purchase','HRMS','Asset','POS','CRM','Inventory','Support'];
+  const count = {};
+  rows.forEach(r => {
+    const mods = r.dataset.m.split('|');
+    mods.forEach(m => count[m] = (count[m] || 0) + 1);
+    r.querySelector('.tags').innerHTML = mods.map(m => '<span>' + m + '</span>').join('');
+  });
+  const opts = [['All', rows.length]].concat(order.filter(m => count[m]).map(m => [m, count[m]]));
+  chips.innerHTML = opts.map(([m, n], i) =>
+    '<button type="button" data-f="' + m + '" aria-pressed="' + (i === 0) + '">' + m + ' <span>' + n + '</span></button>').join('');
+  const show = f => {
+    let n = 0;
+    rows.forEach(r => {
+      const on = f === 'All' || r.dataset.m.split('|').includes(f);
+      r.hidden = !on;
+      if (on) n++;
+    });
+    chips.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f));
+    shown.textContent = f === 'All' ? 'Showing all ' + n + ' projects' : 'Showing ' + n + ' of ' + rows.length + ' projects with ' + f;
+  };
+  chips.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (b) show(b.dataset.f);
+  });
+  show('All');
+
+  const copy = document.getElementById('copy');
+  const msg = document.getElementById('copied');
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('lukkulukman29@gmail.com');
+      msg.textContent = 'Email copied';
+    } catch (err) {
+      msg.textContent = 'Copy is blocked here. Select the address above instead.';
+    }
+  });
+}
+</script>
+</body>
+</html>
